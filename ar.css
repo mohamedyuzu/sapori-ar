@@ -1,0 +1,6 @@
+*{box-sizing:border-box}body{margin:0;background:#fffaf7;color:#171827;font:16px/1.5 'DM Sans',Arial,sans-serif}
+header{padding:14px 18px;font:700 22px 'Playfair Display',Georgia,serif}.mark{color:#c57c80}main{max-width:640px;margin:auto;padding:0 16px 28px}
+model-viewer{display:block;width:100%;height:min(62svh,560px);border-radius:16px;background:radial-gradient(circle at 50% 45%,#fff9f2,#f0d6d0);--poster-color:transparent}
+#arButton{position:absolute;left:16px;right:16px;bottom:16px;border:0;border-radius:30px;background:#171827;color:#fff;font:700 18px 'DM Sans',Arial,sans-serif;padding:17px}
+#state{text-align:center;margin:12px 0;color:#5f5860}section{background:#f9e1e0;border-radius:16px;padding:16px 18px}.top{display:flex;justify-content:space-between;gap:12px;align-items:baseline}h1{font:700 24px/1.2 'Playfair Display',Georgia,serif;margin:0}strong{white-space:nowrap;font-size:19px}
+section ul{margin:8px 0 0;padding:0;list-style:none;color:#4f484e}details{margin:16px 0}summary{font-weight:600;color:#8a474b;padding:8px 0}details ul{padding-left:20px}footer,footer a{font-size:13px;color:#6f6266}

@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fffaf7"><title>Sapori Pizzeria · Your pizza in AR</title>
+<link rel="stylesheet" href="fonts.css"><link rel="stylesheet" href="ar.css">
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/"}}</script>
+<script type="module" src="vendor/model-viewer.min.js"></script>
+</head>
+<body>
+<header><span class="mark">✳</span> Sapori</header>
+<main>
+ <model-viewer id="pizza" src="assets/pizza-mobile.glb" alt="Your pizza as a 3D model" ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" ar-scale="fixed" camera-controls auto-rotate shadow-intensity="1.1" shadow-softness=".6" camera-orbit="20deg 52deg 105%" touch-action="pan-y" interaction-prompt="none">
+  <button slot="ar-button" id="arButton">View on my table</button>
+  <div slot="progress-bar" hidden></div>
+ </model-viewer>
+ <p id="state" role="status">Loading your pizza…</p>
+ <section><div class="top"><h1 id="name">Sapori pizza</h1><strong id="price"></strong></div><ul id="list"></ul></section>
+ <details><summary>AR does not open?</summary><ul><li>Android: use Chrome, and install or update “Google Play Services for AR”.</li><li>iPhone: open this page in Safari, not inside another app.</li><li>Point the phone at a table with some light and texture, and move it slowly.</li><li>Not every phone supports AR. You can still turn the pizza with your finger.</li></ul></details>
+ <footer>3D model “Pizza” by <a href="https://sketchfab.com/3d-models/pizza-cdc2c970c84244b3b3293dd022b4fdfa">erebus3d</a>, CC BY 4.0, toppings added.</footer>
+</main>
+<script type="module" src="ar.js"></script>
+</body></html>
