@@ -10,12 +10,12 @@
 <body>
 <header><span class="mark">✳</span> Sapori</header>
 <main>
- <model-viewer id="pizza" src="assets/pizza-mobile.glb" alt="Your pizza as a 3D model" ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" ar-scale="fixed" camera-controls auto-rotate shadow-intensity="1.1" shadow-softness=".6" camera-orbit="20deg 52deg 105%" touch-action="pan-y" interaction-prompt="none">
+ <model-viewer id="pizza" src="assets/pizza-mobile.glb" alt="Your pizza as a 3D model" ar ar-modes="webxr scene-viewer quick-look" ar-placement="floor" ar-scale="fixed" camera-controls auto-rotate shadow-intensity="1.1" shadow-softness=".6" camera-orbit="8deg 60deg 82%" min-camera-orbit="auto auto 50%" touch-action="pan-y" interaction-prompt="none">
   <button slot="ar-button" id="arButton">View on my table</button>
   <div slot="progress-bar" hidden></div>
  </model-viewer>
  <p id="state" role="status">Loading your pizza…</p>
- <section><div class="top"><h1 id="name">Sapori pizza</h1><strong id="price"></strong></div><ul id="list"></ul></section>
+ <section><div class="top"><h1 id="name">Sapori pizza</h1><strong id="price"></strong></div><p id="about"></p><ul id="list"></ul></section>
  <details><summary>AR does not open?</summary><ul><li>Android: use Chrome, and install or update “Google Play Services for AR”.</li><li>iPhone: open this page in Safari, not inside another app.</li><li>Point the phone at a table with some light and texture, and move it slowly.</li><li>Not every phone supports AR. You can still turn the pizza with your finger.</li></ul></details>
  <footer>3D model “Pizza” by <a href="https://sketchfab.com/3d-models/pizza-cdc2c970c84244b3b3293dd022b4fdfa">erebus3d</a>, CC BY 4.0, toppings added.</footer>
 </main>
